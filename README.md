@@ -31,7 +31,7 @@ extract key metrics, and return structured analytics via a REST API. It is fully
 ### Prerequisites
 * Java 21 or higher
 * Maven 3.9+
-* Docker (optional)
+* Docker 
 
 ### Running Locally with Maven
 ```bash
