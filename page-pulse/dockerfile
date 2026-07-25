@@ -1,13 +1,19 @@
 # Step 1: Maven Build Stage
 FROM maven:3.9.6-eclipse-temurin-17 AS build
 WORKDIR /app
-COPY pom.xml .
-COPY src ./src
+
+# Wildcard copy taaki nested page-pulse/ folder auto-detect ho jaye
+COPY . .
+
+# Maven build run karein
 RUN mvn clean package -DskipTests
 
 # Step 2: Runtime Stage
 FROM eclipse-temurin:17-jre
 WORKDIR /app
-COPY --from=build /app/target/*.jar app.jar
+
+# Target folder me kisi bhi subpath se JAR search karke copy karein
+COPY --from=build /app/**/target/*.jar app.jar
+
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "app.jar"]
