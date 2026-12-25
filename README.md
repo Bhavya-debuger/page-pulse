@@ -127,10 +127,4 @@ Parses raw HTML or web input payloads and extracts target metric data.
 
 ## 🌐 Live Deployment
 
-* **Live Application:** [https://page-pulse-api-pcka.onrender.com]
-
----
-
-> Built for Digital Heroes Training Task — (https://digitalheroesco.com)
-
-```                                                                                                                               
+* **Live Application:** [https://page-pulse-api-pcka.onrender.com                                                                                                                            
